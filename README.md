@@ -90,5 +90,4 @@ xcodebuild test \
 Report: `ios/build/reports/tests/index.html`
 
 ## Reports
-- **Markdown report:** `REPORT.md`
-- **HTML report:** `REPORT.html` (formatted version of `REPORT.md`)
+- **Markdown report:** `ios/build/reports/tests/index.html`
